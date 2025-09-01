@@ -21,6 +21,9 @@ import { DiRedis, DiJavascript1 } from "react-icons/di";
 import { FaNodeJs, FaCogs } from "react-icons/fa";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { AiOutlineApi } from "react-icons/ai"; // API icon
+// import { MdResponsive } from "react-icons/md";
+import { FaMobileAlt } from "react-icons/fa";       // Mobile
+
 
 export const NAVIGATION_LINKS = [
   { label: "Projects", href: "#projects" },
@@ -34,10 +37,49 @@ export const HERO = {
   name: "Muhammad Talha Tahir",
   greet: "Hello there! 👋🏻",
   description:
-    "Highly motivated and results-oriented Software Engineer with upto 1 year of experience building engaging mobile applications using react native. Proven ability to deliver high-quality features and integrate APIs to enhance functionality.",
+    "Results-oriented React Native Developer having 1+ year of experience with strong programming fundamentals and practical experience in mobile app development. Passionate about building solutions that empower people and organizations.",
 };
 
-export const PROJECTS = [
+export const PROFESSIONAL_PROJECTS = [
+  {
+    id: 1,
+    name: "KASH PAY",
+    description:
+      "I developed a fintech application, similar to Nayapay, targeted at the US market. The app was built from scratch, with reusable components implemented throughout to ensure efficiency and maintain consistency. Additionally, I integrated Stripe to enable seamless and secure transactions.",
+    image: projectImage5,
+    // githubLink: "https://github.com/MuhammadTalhaTahir1/Fit_Fusion",
+    developedAt: "TxLabz"
+  },
+  {
+    id: 2,
+    name: "Build Track",
+    description:
+      "This is a construction-based application with three main roles: Client, Manager, and Worker. I implemented the real-time chat feature in it using Firebase and Firestore, enabling smooth and instant communication between users.",
+    image: projectImage4,
+    // githubLink: "https://github.com/MuhammadTalhaTahir1/Fit_Fusion",
+    developedAt: "TxLabz"
+  },
+  {
+    id: 3,
+    name: "Logistica Urbana",
+    description:
+      "This is a courier-based delivery app that supports multiple vehicle types, including trucks, cars, motorcycles, and bicycles. I contributed to the UI development of this ongoing project, focusing on creating responsive, clean interfaces that aligned with the design requirements.",
+    image: projectImage2,
+    // githubLink: "https://github.com/MuhammadTalhaTahir1/Fit_Fusion",
+    developedAt: "The First Sol"
+  },
+  {
+    id: 4,
+    name: "Oyasis",
+    description:
+      "This is a social media application similar to Instagram, designed to enhance user engagement and content sharing. I contributed to the frontend UI development as part of a collaborative team, ensuring a responsive and user-friendly experience across various screen sizes.",
+    image: projectImage3,
+    // githubLink: "https://github.com/MuhammadTalhaTahir1/Fit_Fusion",
+    developedAt: "The First Sol"
+  },
+]
+
+export const PERSONAL_PROJECTS = [
   {
     id: 1,
     name: "Fit Fusion",
@@ -112,8 +154,13 @@ export const SKILLS = [
     experience: "1 year",
   },
   {
+    icon: <SiRedux className="text-4xl text-purple-600 lg:text-5xl" />,
+    name: "Redux Query",
+    experience: "6 month",
+  },
+  {
     icon: <AiOutlineApi className="text-4xl text-blue-600 lg:text-5xl" />,
-    name: "Third-Party API Integration",
+    name: "Third-Party API Integration / REST Api's",
     experience: "1 year",
   },
   {
@@ -131,29 +178,41 @@ export const SKILLS = [
     name: "TypeScript",
     experience: "3 months",
   },
+  {
+    icon: <FaMobileAlt className="text-4xl text-blue-500 lg:text-5xl" />,
+    name: "Resposive Design",
+    experience: "1 year",
+  },
 ];
 
 export const EXPERIENCES = [
   {
-    title: "Associate React Native Developer",
-    company: "The Firstt Sol",
-    duration: "Oct 2024 - Present",
+    title: "React Native Dev",
+    company: "TxLabz",
+    duration: "Feb 2025 - Present",
     description:
-      "Currently working as an Associate React Native Developer during the probation period. Contributing to the development of Oyasis, a social media application and Logistika Urbana, a dilivery app, built from scratch using React Native and TypeScript. Developing features for seamless user experiences. Collaborating on core functionalities, including user interactions.",
+      "I am currently working at TxxLabz, where I handle client communication, manage multiple projects, and contribute to building a Fintech app from scratch. My role involves UI design, implementing core functionalities, and ensuring timely project delivery.",
   },
   {
-    title: "React Native Developer (remote)",
-    company: "iParagons Technologies",
-    duration: "July 2024 - Sept 2024",
+    title: "Associate React Native Dev",
+    company: "The First Sol",
+    duration: "Oct 2024 - Feb 2025",
     description:
-      "Gained hands-on experience with React Native CLI projects and Android Studio during this tenure. Maintained and updated an ongoing React Native project, ensuring stability and performance. Implemented Google Mobile Ads into the project, enhancing monetization capabilities. Demonstrated strong problem-solving skills and adaptability in a remote working environment.",
+      "I worked on two projects where I was responsible for UI implementation and developing core functionalities. My role also included providing daily reports to clients and actively collaborating with the team to ensure smooth project progress.",
   },
+  // {
+  //   title: "React Native Developer (remote)",
+  //   company: "iParagons Technologies",
+  //   duration: "July 2024 - Sept 2024",
+  //   description:
+  //     "Gained hands-on experience with React Native CLI projects and Android Studio during this tenure. Maintained and updated an ongoing React Native project, ensuring stability and performance. Implemented Google Mobile Ads into the project, enhancing monetization capabilities. Demonstrated strong problem-solving skills and adaptability in a remote working environment.",
+  // },
   {
     title: "React Native Developer intern",
     company: "Codek Technologies",
     duration: "April 2024 - June 2024",
     description:
-      "Gained hands-on experience with React Native projects using TypeScript. Oversaw and enhanced a continuous React Native project, focusing on stability and optimizing performance. Conducted testing and debugging to ensure high-quality application performance. Engaged in code reviews, offering valuable feedback to enhance code quality. Collaborated in an Agile setting, participating in daily stand-ups, sprint planning sessions.",
+      "I integrated Google AdSense into the project and assisted in UI development while actively participating in agile methodologies. During this time, I also gained hands-on experience in React Native with TypeScript.",
   },
 ];
 
