@@ -51,6 +51,15 @@ export const PROFESSIONAL_PROJECTS = [
     developedAt: "TxLabz"
   },
   {
+    id: 1,
+    name: "Cercles",
+    description:
+      "Cercles, is a private member-only home-sharing and lifestyle application. My contributions included building new features for member listings, optimizing the app’s performance, and enhancing community interactions.",
+    image: projectImage6,
+    liveLink: "https://apps.apple.com/pk/app/cercles/id6476060173",
+    developedAt: "TxLabz"
+  },
+  {
     id: 2,
     name: "Build Track",
     description:

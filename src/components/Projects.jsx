@@ -51,14 +51,21 @@ const Projects = () => {
               <p className="mb-12 p-4">{project.description}</p>
               <a
                 className="rounded-full bg-white px-4 py-2 text-black hover:bg-gray-300"
-                href={project.githubLink}
+                href={project.githubLink || project.liveLink} // pick whichever is present
                 target="_blank"
                 rel="noopener noreferrer"
               >
                 <div className="flex items-center">
                   <span>Worked on this Project at {project.developedAt}</span>
-                  {/* <span>View on GitHub</span>
-                  <MdArrowOutward /> */}
+                  <span style={{ marginLeft: "6px" }}>
+                    {" "}
+                    {project.githubLink
+                      ? "View on GitHub"
+                      : project.liveLink
+                      ? "View on App Store"
+                      : ""}
+                  </span>
+                  {project?.liveLink &&  <MdArrowOutward />}
                 </div>
               </a>
             </motion.div>
