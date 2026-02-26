@@ -43,6 +43,17 @@ export const HERO = {
 export const PROFESSIONAL_PROJECTS = [
   {
     id: 1,
+    name: "Palmz - The Gili's App",
+    description:
+      "A location-based food delivery and tourist services platform for the Gili Islands built with Expo, enhancing convenience for travelers and local businesses. Developed Firebase Cloud Functions to support scalable multi-activity booking workflows with secure Xendit payment processing.",
+    image: projectImage3,
+    // githubLink: "https://github.com/MuhammadTalhaTahir1/Fit_Fusion",
+    developedAt: "TxLabz",
+    liveLink: "https://apps.apple.com/pk/app/palmz-the-gilis-app/id1463201590",
+    androidLiveLink: "https://play.google.com/store/apps/details?id=io.gilipedeller&hl=en"
+  },
+  {
+    id: 2,
     name: "KASH PAY",
     description:
       "I developed a fintech application, similar to Nayapay, targeted at the US market. The app was built from scratch, with reusable components implemented throughout to ensure efficiency and maintain consistency. Additionally, I integrated Stripe to enable seamless and secure transactions.",
@@ -51,7 +62,7 @@ export const PROFESSIONAL_PROJECTS = [
     developedAt: "TxLabz"
   },
   {
-    id: 1,
+    id: 3,
     name: "Cercles",
     description:
       "Cercles, is a private member-only home-sharing and lifestyle application. My contributions included building new features for member listings, optimizing the app’s performance, and enhancing community interactions.",
@@ -60,7 +71,7 @@ export const PROFESSIONAL_PROJECTS = [
     developedAt: "TxLabz"
   },
   {
-    id: 2,
+    id: 4,
     name: "Build Track",
     description:
       "This is a construction-based application with three main roles: Client, Manager, and Worker. I implemented the real-time chat feature in it using Firebase and Firestore, enabling smooth and instant communication between users.",
@@ -69,7 +80,7 @@ export const PROFESSIONAL_PROJECTS = [
     developedAt: "TxLabz"
   },
   {
-    id: 3,
+    id: 5,
     name: "Logistica Urbana",
     description:
       "This is a courier-based delivery app that supports multiple vehicle types, including trucks, cars, motorcycles, and bicycles. I contributed to the UI development of this ongoing project, focusing on creating responsive, clean interfaces that aligned with the design requirements.",
@@ -78,7 +89,7 @@ export const PROFESSIONAL_PROJECTS = [
     developedAt: "The First Sol"
   },
   {
-    id: 4,
+    id: 6,
     name: "Oyasis",
     description:
       "This is a social media application similar to Instagram, designed to enhance user engagement and content sharing. I contributed to the frontend UI development as part of a collaborative team, ensuring a responsive and user-friendly experience across various screen sizes.",
