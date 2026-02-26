@@ -37,7 +37,7 @@ export const HERO = {
   name: "Muhammad Talha Tahir",
   greet: "Hello there! 👋🏻",
   description:
-    "Results-oriented React Native Developer having 1+ year of experience with strong programming fundamentals and practical experience in mobile app development. Passionate about building solutions that empower people and organizations.",
+    "Results-oriented React Native Developer having almost 2 Years of experience with strong programming fundamentals and practical experience in mobile app development. Passionate about building solutions that empower people and organizations.",
 };
 
 export const PROFESSIONAL_PROJECTS = [
