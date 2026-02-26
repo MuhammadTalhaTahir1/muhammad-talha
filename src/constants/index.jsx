@@ -161,47 +161,47 @@ export const SKILLS = [
   {
     icon: <DiJavascript1 className="text-4xl text-yellow-500 lg:text-5xl" />,
     name: "JavaScript",
-    experience: "1 year",
+    experience: "****",
   },
   {
     icon: <TbBrandReactNative className="text-4xl text-cyan-400 lg:text-5xl" />,
     name: "React Native",
-    experience: "1 year",
+    experience: "****",
   },
   {
     icon: <SiRedux className="text-4xl text-purple-600 lg:text-5xl" />,
     name: "Redux Toolkit",
-    experience: "1 year",
+    experience: "****",
   },
   {
     icon: <SiRedux className="text-4xl text-purple-600 lg:text-5xl" />,
     name: "Redux Query",
-    experience: "6 month",
+    experience: "****",
   },
   {
     icon: <AiOutlineApi className="text-4xl text-blue-600 lg:text-5xl" />,
     name: "Third-Party API Integration / REST Api's",
-    experience: "1 year",
+    experience: "****",
   },
   {
     icon: <SiFirebase className="text-4xl text-yellow-500 lg:text-5xl" />,
     name: "Firebase",
-    experience: "1 year",
+    experience: "****",
   },
   {
     icon: <FaCogs className="text-4xl text-purple-500 lg:text-5xl" />,
     name: "Formik & Yup",
-    experience: "4 months",
+    experience: "****",
   },
   {
     icon: <SiTypescript className="text-4xl text-blue-500 lg:text-5xl" />,
     name: "TypeScript",
-    experience: "3 months",
+    experience: "****",
   },
   {
     icon: <FaMobileAlt className="text-4xl text-blue-500 lg:text-5xl" />,
     name: "Resposive Design",
-    experience: "1 year",
+    experience: "****",
   },
 ];
 
@@ -211,12 +211,12 @@ export const EXPERIENCES = [
     company: "TxLabz",
     duration: "Feb 2025 - Present",
     description:
-      "I am currently working at TxxLabz, where I handle client communication, manage multiple projects, and contribute to building a Fintech app from scratch. My role involves UI design, implementing core functionalities, and ensuring timely project delivery.",
+      "I am currently working at TxLabz, where I handle client communication, manage multiple projects, and develop a Fintech app from scratch. My role involves UI design, implementing core functionalities, and ensuring timely project delivery.",
   },
   {
     title: "Associate React Native Dev",
     company: "The First Sol",
-    duration: "Oct 2024 - Feb 2025",
+    duration: "May 2024 - Feb 2025",
     description:
       "I worked on two projects where I was responsible for UI implementation and developing core functionalities. My role also included providing daily reports to clients and actively collaborating with the team to ensure smooth project progress.",
   },
@@ -227,13 +227,13 @@ export const EXPERIENCES = [
   //   description:
   //     "Gained hands-on experience with React Native CLI projects and Android Studio during this tenure. Maintained and updated an ongoing React Native project, ensuring stability and performance. Implemented Google Mobile Ads into the project, enhancing monetization capabilities. Demonstrated strong problem-solving skills and adaptability in a remote working environment.",
   // },
-  {
-    title: "React Native Developer intern",
-    company: "Codek Technologies",
-    duration: "April 2024 - June 2024",
-    description:
-      "I integrated Google AdSense into the project and assisted in UI development while actively participating in agile methodologies. During this time, I also gained hands-on experience in React Native with TypeScript.",
-  },
+  // {
+  //   title: "React Native Developer intern",
+  //   company: "Codek Technologies",
+  //   duration: "April 2024 - June 2024",
+  //   description:
+  //     "I integrated Google AdSense into the project and assisted in UI development while actively participating in agile methodologies. During this time, I also gained hands-on experience in React Native with TypeScript.",
+  // },
 ];
 
 export const EDUCATION = [
