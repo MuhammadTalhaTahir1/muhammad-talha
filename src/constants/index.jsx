@@ -37,7 +37,7 @@ export const HERO = {
   name: "Muhammad Talha Tahir",
   greet: "Hello there! 👋🏻",
   description:
-    "Results-oriented React Native Developer having almost 2 Years of experience with strong programming fundamentals and practical experience in mobile app development. Passionate about building solutions that empower people and organizations.",
+    "I'm all about building mobile apps that solve real problems and feel great to use 💡 — clean UI on the surface, rock-solid native logic underneath. From fintech wallets to AI-powered tools, I craft cross-platform iOS and Android apps that real users actually love. ALMOST 3 years deep into React Native — always shipping, always building. Let's connect. 🚀",
 };
 
 export const PROFESSIONAL_PROJECTS = [
